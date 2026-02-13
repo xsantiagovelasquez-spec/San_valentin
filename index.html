@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Mi bb, sara lucia ❤️</title>
+
+<style>
+body {
+    background: #ffe6f0;
+    font-family: Arial;
+    text-align: center;
+    margin: 0;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+h1 {
+    color: #e6005c;
+}
+
+#tree {
+    font-size: 150px;
+}
+
+#time {
+    font-size: 20px;
+    color: #444;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Para mi leona hermosa,te amo </h1>
+
+<p>Si Desde que te conoci, mi mundo cambio porque tu te volviste mi mundo, se que llegaras lejos y se que lo haras porque eres una mujer muy fuerte 
+siempre e sabido lo capaz que eres, lo diferente que eres en un mundo loco, Tus ojos representan dos maravilas de el planeta, El color azul representa
+el mar tan profundo y extenso, asi para perderme en tu mirada, y el verde que representa la pureza y la naturaleza,te amo mi pequeña luci </p>
+
+<div id="tree">🌸🌳🌸</div>
+
+<div id="time"></div>
+
+</div>
+
+<script>
+const startDate = new Date("2025-02-14 00:00:00");
+
+function updateTime() {
+
+    const now = new Date();
+    const diff = now - startDate;
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+    const seconds = Math.floor((diff / 1000) % 60);
+
+    document.getElementById("time").innerHTML =
+    `Mi amor por ti comenzó hace:<br>
+    ${days} días ${hours} horas ${minutes} minutos ${seconds} segundos`;
+}
+
+setInterval(updateTime, 1000);
+updateTime();
+</script>
+
+</body>
+</html>
